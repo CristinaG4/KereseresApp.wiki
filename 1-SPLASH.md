@@ -5,4 +5,4 @@
 ***
 El Splash se muestra durante unos segundos, visualizando nuestro logo.
 ***
-[Visualizar Splash](https://github.com/CristinaG4/KereseresApp/blob/master/app/src/capturasPantalla/splash.jpeg)
+[Visualizar Splash](https://github.com/CristinaG4/KereseresApp/blob/master/app/src/capturasPantalla/splash2.jpeg)
