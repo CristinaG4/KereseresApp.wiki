@@ -12,6 +12,8 @@ A continuación mostramos diferentes pantallas, ya que hemos testeado diversos e
 Cuando el usuario introduce un email o contraseña incorrectos o inexistentes, la aplicación lanza un toast con un mensaje de error.
 ***
 [Visualizar Login con campos vacíos](https://github.com/CristinaG4/KereseresApp/blob/master/app/src/capturasPantalla/error_logincamposvacios.jpg)
+
+Cuando el usuario quiere loguearse sin rellenar los campos, salta un toast comunicándolo.
 ***
 [Visualizar Login correcto](https://github.com/CristinaG4/KereseresApp/blob/master/app/src/capturasPantalla/login_correcto.jpg)
 
