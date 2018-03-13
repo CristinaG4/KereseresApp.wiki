@@ -16,4 +16,8 @@ En la esquina superior derecha podrá observar un menú con diversas opciones, c
 ***
 [Visualizar pantalla principal + filtro](https://github.com/CristinaG4/KereseresApp/blob/master/app/src/capturasPantalla/filtro_clases.jpg)
 
+En la parte inferior se puede visualizar la barra de filtrado,con las diferentes opciones.
+***
+[Visualizar pantalla principal + botón flotante](https://github.com/CristinaG4/KereseresApp/blob/master/app/src/capturasPantalla/menu_crearpedido.jpg)
+
 En la parte superior de la barra de filtrado, se ve un botón flotante que sirve para que el usuario pueda crear tanto ofertas como demandas.
