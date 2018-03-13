@@ -18,3 +18,7 @@ Cuando el usuario quiere loguearse sin rellenar los campos, salta un toast comun
 [Visualizar Login correcto](https://github.com/CristinaG4/KereseresApp/blob/master/app/src/capturasPantalla/login_correcto.jpg)
 
 Cuando el usuario introduce los credenciales correctos, pasa a la siguiente pantalla mostrando un toast comunicando inicio de sesión correcto.
+***
+[Visualizar Reset Password](https://github.com/CristinaG4/KereseresApp/blob/master/app/src/capturasPantalla/recuperarpassword_correcto.jpg)
+
+Si el usuario olvida su contraseña, tendrá la opción de cambiarla, seleccionando la opción de "Password?", que le llevará a otra pantalla donde podrá su dirección email, de manera que le llegará un correo para cambiar su contraseña actual.
