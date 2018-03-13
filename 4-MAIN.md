@@ -9,7 +9,7 @@ En la parte inferior tenemos un filtro para las ofertas o demandas, compuesto po
 
 ***
 [Visualizar pantalla principal](https://github.com/CristinaG4/KereseresApp/blob/master/app/src/capturasPantalla/lista_demandas.jpg)
-***
+
 En la esquina superior derecha podrá observar un menú con diversas opciones, como ver el perfil del usuario que esta logueado en ese momento, así como eliminar su cuenta de la aplicación.
 
 ***
